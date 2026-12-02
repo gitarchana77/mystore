@@ -62,6 +62,3 @@ npm run dev
 
 The server requires a MongoDB database. Keep real connection strings and JWT secrets in local environment files; do not commit them.
 
-## Ownership
-
-This project is owned and deployed by [Archana](https://github.com/gitarchana77).
